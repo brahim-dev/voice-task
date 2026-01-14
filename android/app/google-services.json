@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "335942591708",
+    "project_id": "voice-task-planner-263cc",
+    "storage_bucket": "voice-task-planner-263cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335942591708:android:d6776e7b6fd84e5931c019",
+        "android_client_info": {
+          "package_name": "com.example.voice_task_planner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0123knBi1JzKPqlk8m0HWkSTDosKXa2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

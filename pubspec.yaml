@@ -1,0 +1,53 @@
+name: voice_task_planner
+description: A Flutter app for shared planning and voice-based task creation.
+publish_to: "none" # This keeps the app private (not published to pub.dev)
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  firebase_storage: ^12.0.0
+  record: ^6.0.0
+  audioplayers: ^6.0.0
+
+
+  # iOS-style icons
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Firebase core + auth + Firestore
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.2.0
+  cloud_firestore: ^5.4.4
+  path_provider: ^2.1.4
+  # Local notifications (for reminders)
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+
+  # Voice input
+  speech_to_text: ^6.6.0
+
+  # Permissions (microphone, notifications on Android)
+  permission_handler: ^11.3.1
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Lints / best practices
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # If you add images later, create an assets folder and uncomment:
+  # assets:
+  #   - assets/
